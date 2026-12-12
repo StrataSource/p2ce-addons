@@ -23,8 +23,8 @@
 			
 			chapters = [
 				{
-					title = "#hl2_Chapter1_Title"
-					save_comment = "#hl2_Chapter1_Title"
+					title = "#Chapter1_Title"
+					save_comment = "#Chapter1_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter1.png"
 						background_map = "background01"
@@ -38,8 +38,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter2_Title"
-					save_comment = "#hl2_Chapter2_Title"
+					title = "#Chapter2_Title"
+					save_comment = "#Chapter2_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter2.png"
 						background_map = "background01"
@@ -51,8 +51,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter3_Title"
-					save_comment = "#hl2_Chapter2_Title"
+					title = "#Chapter3_Title"
+					save_comment = "#Chapter2_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter3.png"
 						background_map = "background02"
@@ -67,8 +67,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter4_Title"
-					save_comment = "#hl2_Chapter5_Title"
+					title = "#Chapter4_Title"
+					save_comment = "#Chapter5_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter4.png"
 						background_map = "background02"
@@ -86,8 +86,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter5_Title"
-					save_comment = "#hl2_Chapter5_Title"
+					title = "#Chapter5_Title"
+					save_comment = "#Chapter5_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter5.png"
 						background_map = "background03"
@@ -99,8 +99,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter6_Title"
-					save_comment = "#hl2_Chapter6_Title"
+					title = "#Chapter6_Title"
+					save_comment = "#Chapter6_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter6.png"
 						background_map = "background03"
@@ -117,8 +117,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter7_Title"
-					save_comment = "#hl2_Chapter7_Title"
+					title = "#Chapter7_Title"
+					save_comment = "#Chapter7_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter7.png"
 						background_map = "background04"
@@ -134,8 +134,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter8_Title"
-					save_comment = "#hl2_Chapter8_Title"
+					title = "#Chapter8_Title"
+					save_comment = "#Chapter8_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter8.png"
 						background_map = "background04"
@@ -150,8 +150,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter9_Title"
-					save_comment = "#hl2_Chapter9_Title"
+					title = "#Chapter9_Title"
+					save_comment = "#Chapter9_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter9.png"
 						background_map = "background05"
@@ -165,8 +165,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter9a_Title"
-					save_comment = "#hl2_Chapter9a_Title"
+					title = "#Chapter9a_Title"
+					save_comment = "#Chapter9a_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter9a.png"
 						background_map = "background05"
@@ -184,8 +184,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter10_Title"
-					save_comment = "#hl2_Chapter10_Title"
+					title = "#Chapter10_Title"
+					save_comment = "#Chapter10_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter10.png"
 						background_map = "background06"
@@ -203,8 +203,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter11_Title"
-					save_comment = "#hl2_Chapter11_Title"
+					title = "#Chapter11_Title"
+					save_comment = "#Chapter11_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter11.png"
 						background_map = "background06"
@@ -221,8 +221,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter12_Title"
-					save_comment = "#hl2_Chapter12_Title"
+					title = "#Chapter12_Title"
+					save_comment = "#Chapter12_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter12.png"
 						background_map = "background07"
@@ -237,8 +237,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter13_Title"
-					save_comment = "#hl2_Chapter13_Title"
+					title = "#Chapter13_Title"
+					save_comment = "#Chapter13_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter13.png"
 						background_map = "background07"
@@ -249,8 +249,8 @@
 					]
 				},
 				{
-					title = "#hl2_Chapter14_Title"
-					save_comment = "#hl2_Chapter13_Title"
+					title = "#Chapter14_Title"
+					save_comment = "#Chapter14_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter14.png"
 						background_map = "background07"
@@ -280,8 +280,8 @@
 
 			chapters = [
 				{
-					title = "#episodic_Chapter1_Title"
-					save_comment = "#episodic_Chapter1_Title"
+					title = "#ep1_Chapter1_Title"
+					save_comment = "#ep1_Chapter1_Title"
 					meta = {
 						thumbnail = "episodic/chapters/chapter1.png"
 						background_map = "ep1_background01"
@@ -295,8 +295,8 @@
 					]
 				},
 				{
-					title = "#episodic_Chapter2_Title"
-					save_comment = "#episodic_Chapter2_Title"
+					title = "#ep1_Chapter2_Title"
+					save_comment = "#ep1_Chapter2_Title"
 					meta = {
 						thumbnail = "episodic/chapters/chapter2.png"
 						background_map = "ep1_background01"
@@ -308,8 +308,8 @@
 					]
 				},
 				{
-					title = "#episodic_Chapter3_Title"
-					save_comment = "#episodic_Chapter3_Title"
+					title = "#ep1_Chapter3_Title"
+					save_comment = "#ep1_Chapter3_Title"
 					meta = {
 						thumbnail = "episodic/chapters/chapter3.png"
 						background_map = "ep1_background01a"
@@ -321,8 +321,8 @@
 					]
 				},
 				{
-					title = "#episodic_Chapter4_Title"
-					save_comment = "#episodic_Chapter4_Title"
+					title = "#ep1_Chapter4_Title"
+					save_comment = "#ep1_Chapter4_Title"
 					meta = {
 						thumbnail = "episodic/chapters/chapter4.png"
 						background_map = "ep1_background02"
@@ -337,8 +337,8 @@
 					]
 				},
 				{
-					title = "#episodic_Chapter5_Title"
-					save_comment = "#episodic_Chapter5_Title"
+					title = "#ep1_Chapter5_Title"
+					save_comment = "#ep1_Chapter5_Title"
 					meta = {
 						thumbnail = "episodic/chapters/chapter5.png"
 						background_map = "ep1_background02"
