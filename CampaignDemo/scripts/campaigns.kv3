@@ -88,10 +88,10 @@
 			chapters = [
 				{
 					// This is the (localizable) name of your chapter.
-					title = "Boinkle"
+					title = "Mechanics Sample"
 					
 					// This is the title of your chapter as displayed by saverestore.
-					save_comment = "Boinkle Save Comment"
+					save_comment = "Mechanics Sample Save Comment"
 					
 					// Specify chapter metadata here.
 					meta = {
@@ -103,7 +103,7 @@
 						// Should either the background map or video fail to load, background_image is displayed by the UI as a last resort.
 						
 						// background_movie = "media/menu_act01.webm"
-						// background_map = "p2ce_background_laser_intro"
+						background_map = "sdk_template_background"
 						background_music = "UIPanorama.Music.P2.Menu1"
 						background_image = "sploinko/campaign_bg.png"
 						
@@ -112,18 +112,19 @@
 						transition_screen = "sploinko/loading/loadingscreen_sample_ch1.png"
 					}
 					
-					// This is the list of maps associated with the chapter. Map-specific overrides (like the one specified in SDK_VEHICLES) can influence how the UI appears to the player.
+					// This is the list of maps associated with the chapter. Map-specific overrides (like the one specified in sdk_barebones_campaign_1) can influence how the UI
+					// appears to the player.
 					maps = [
 						{
-							name = "sdk_template_mechanics_cm"
+							name = "sdk_template_mechanics"
 							meta = {
 								name = "P2:CE SDK Mod Template - Mechanics Sample"
 							}
 						},
 						{
-							name = "sdk_vehicles_cm"
+							name = "sdk_barebones_campaign_1"
 							meta = {
-								name = "P2:CE SDK Mod Template - SDK Vehicles"
+								title = "Blank Map 1"
 								transition_screen = "vgui/loading_screens/loadingscreen_sample_ch1_alt"
 							}
 						},
@@ -153,9 +154,9 @@
 					// Map list
 					maps = [
 						{
-							name = "sdk_template_mechanics_2_cm"
+							name = "sdk_barebones_campaign_2"
 							meta = {
-								name = "P2:CE SDK Mod Template - elpmaS scinahceM"
+								title = "Blank Map 2"
 							}
 						},
 					]
@@ -172,7 +173,7 @@
 						thumbnail = "sploinko/chapters/chapter3.png"
 						
 						// Background assets
-						background_map = "background02"
+						background_map = "sdk_template_background"
 						background_music = "UIPanorama.Music.P2.Menu3"
 						background_image = "sploinko/campaign_bg.png"
 
@@ -183,7 +184,12 @@
 					
 					// Map list
 					maps = [
-						{ name = "mp_coop_community_hub" },
+						{
+							name = "sdk_barebones_campaign_3"
+							meta = {
+								title = "Blank Map 3"
+							}
+						},
 					]
 				},
 				
@@ -244,8 +250,8 @@
 
 			chapters = [
 				{
-					title = "#episodic_Chapter1_Title"
-					save_comment = "#episodic_Chapter1_Title"
+					title = "#ep1_Chapter1_Title"
+					save_comment = "#ep1_Chapter1_Title"
 					
 					meta = {
 						thumbnail = "p2ce/news_splash.png"

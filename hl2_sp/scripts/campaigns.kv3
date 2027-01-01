@@ -250,7 +250,7 @@
 				},
 				{
 					title = "#Chapter14_Title"
-					save_comment = "#Chapter14_Title"
+					save_comment = "#Chapter13_Title"
 					meta = {
 						thumbnail = "hl2/chapters/chapter14.png"
 						background_map = "background07"

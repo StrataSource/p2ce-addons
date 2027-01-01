@@ -1,14 +1,20 @@
 <!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
 {
-	mod = "Portal 1"
-	description = "Valve's Portal 1 Singleplayer Campaign"
-	type = "campaign"
-	thumbnail = ""
-	authors = [  ]
+	mod = "Portal 1 (Campaign Support)"
+	description = "This official P2:CE addon adds the necessary campaign script to play Portal 1 maps and chapters from the in-game UI.\r\n\r\n[h2]Does this addon include Portal 1 assets\?[/h2]\r\nNo, this addon does not include Portal 1 assets. You must own Portal 1 and have it mounted to P2:CE in order for this addon to properly function.\r\n\r\n[h2]How do I adjust my mounts\?[/h2]\r\nNavigate to your P2:CE install folder and go to p2ce/cfg/mounts.kv\r\nWithin this file contains comments and common game titles to mount\r\n\r\nIf you need extra assistance configuring mounts in P2:CE, check out the Strata Wiki for information: https://wiki.stratasource.org/modding/overview/mounts\r\n\r\nOr join our official Discord server for more help:\r\nhttps://p2ce.org/discord\r\n\r\n[h2]Does this fully work\?[/h2]\r\nCurrently, Portal 1 does not have full functionality on P2:CE. You may experience issues like missing or replaced textures, broken animations, crashing, missing gameplay elements crucial for progression, and more. While we plan to fix some of these issues in the future, it is not a high priority. Please do not report bugs related to Portal 1."
+	type = "Campaign"
+	id = 0
+	thumbnail = ".assets/p1thumb.png"
+	authors = 
+	[
+		"#MainMenu_Campaigns_Valve_Author",
+	]
 	dependencies = [  ]
 	tags = 
 	[
-		"Singleplayer"
+		"Singleplayer",
+		"Long (8+ maps)",
+		"Game Port",
 	]
 	ignore = [  ]
 	metadata = 
